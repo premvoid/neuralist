@@ -1,0 +1,1636 @@
+[
+  {
+    "id": "tool-chatgpt",
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "tagline": "Multimodal conversational AI workspace for reasoning, coding, and creation.",
+    "shortDescription": "OpenAI's flagship conversational assistant for writing, problem-solving, code generation, voice mode, and deep research.",
+    "detailedDescription": "ChatGPT is a versatile multimodal AI platform built by OpenAI that combines reasoning models, real-time web search, file analysis, image generation, and Canvas collaboration in a unified workspace. Whether you are debugging an algorithm, outlining a thesis, or drafting product specs, ChatGPT adapts seamlessly across text, voice, vision, and structured data.",
+    "categoryId": "productivity",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Plus $20/mo · Team $25/seat/mo",
+    "websiteUrl": "https://chatgpt.com",
+    "domain": "chatgpt.com",
+    "brandColor": "#10A37F",
+    "featured": true,
+    "popularity": 99,
+    "addedAt": "2026-01-10",
+    "skillLevel": "All Levels",
+    "features": [
+      "Advanced reasoning & deep research modes",
+      "Canvas side-by-side editing for prose and code",
+      "Real-time web browsing with inline citations",
+      "Data analysis for CSV, Excel, and PDF uploads",
+      "Custom GPTs for repeatable specialized workflows"
+    ],
+    "useCases": [
+      "Drafting technical specs, essays, and structured reports",
+      "Rapid prototyping and debugging across Python, JS, and SQL",
+      "Summarizing lengthy PDFs and extracting structured tables",
+      "Interactive voice brainstorming and language practice"
+    ],
+    "advantages": [
+      "Fastest all-around generalist assistant across modalities",
+      "Rich ecosystem of Custom GPTs and native integrations",
+      "Reliable code interpreter sandbox for charts and math"
+    ],
+    "tags": ["chatbot", "reasoning", "multimodal", "assistant", "openai"],
+    "similarSlugs": ["claude", "gemini", "perplexity"]
+  },
+  {
+    "id": "tool-claude",
+    "slug": "claude",
+    "name": "Claude",
+    "tagline": "Thoughtful, high-context AI partner built for nuanced writing and software engineering.",
+    "shortDescription": "Anthropic's AI assistant known for natural prose, deep codebase comprehension, and interactive Artifacts.",
+    "detailedDescription": "Claude by Anthropic excels at long-context reasoning, complex software engineering, and clear, human-sounding writing. With interactive Artifacts, Projects for persistent team knowledge, and strong instruction adherence, Claude serves as a dependable collaborator for developers, researchers, and writers.",
+    "categoryId": "writing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Pro $20/mo · Max & Team plans",
+    "websiteUrl": "https://claude.ai",
+    "domain": "claude.ai",
+    "brandColor": "#D97757",
+    "featured": true,
+    "popularity": 98,
+    "addedAt": "2026-01-12",
+    "skillLevel": "All Levels",
+    "features": [
+      "Live interactive Artifacts preview for React, SVG, and docs",
+      "Projects with shared context windows and custom instructions",
+      "Exceptional long-document comprehension and synthesis",
+      "High-precision refactoring and architectural code reviews",
+      "Claude Code CLI integration for terminal workflows"
+    ],
+    "useCases": [
+      "Writing publication-ready articles and product documentation",
+      "Architecting and refactoring multi-file software systems",
+      "Analyzing legal contracts, research papers, and strategy memos",
+      "Generating interactive UI prototypes directly inside chat"
+    ],
+    "advantages": [
+      "Less generic phrasing with superior editorial tone",
+      "Strong instruction following on complex constraints",
+      "Seamless visual previewing via Artifacts"
+    ],
+    "tags": ["anthropic", "writing", "coding", "artifacts", "long-context"],
+    "similarSlugs": ["chatgpt", "gemini", "cursor"]
+  },
+  {
+    "id": "tool-gemini",
+    "slug": "gemini",
+    "name": "Gemini",
+    "tagline": "Google's natively multimodal AI connected across Search, Workspace, and massive context.",
+    "shortDescription": "Multimodal AI assistant with million-token context, native video/audio understanding, and Workspace integration.",
+    "detailedDescription": "Google Gemini brings native multimodal intelligence across text, images, audio, video, and code. Deeply integrated with Gmail, Docs, Drive, and Google Search, Gemini handles massive context windows effortlessly—making it ideal for analyzing entire repositories, lecture videos, and multi-document research libraries.",
+    "categoryId": "research",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Google AI Pro $19.99/mo",
+    "websiteUrl": "https://gemini.google.com",
+    "domain": "gemini.google.com",
+    "brandColor": "#648BFF",
+    "featured": true,
+    "popularity": 97,
+    "addedAt": "2026-01-14",
+    "skillLevel": "All Levels",
+    "features": [
+      "Massive context window for books, codebases, and video",
+      "Native Google Workspace integration (Docs, Gmail, Drive)",
+      "Deep Research agent that compiles cited multi-source reports",
+      "Gems for customizable, reusable persona workflows",
+      "Real-time grounding with Google Search"
+    ],
+    "useCases": [
+      "Synthesizing hour-long recorded lectures or product demos",
+      "Drafting and organizing content directly inside Google Docs",
+      "Conducting multi-step market and academic literature reviews",
+      "Building full-stack prototypes with multimodal inputs"
+    ],
+    "advantages": [
+      "Unmatched native integration for Google Workspace users",
+      "Handles huge multi-file and video contexts cleanly",
+      "Fast response times with live search grounding"
+    ],
+    "tags": ["google", "multimodal", "research", "workspace", "long-context"],
+    "similarSlugs": ["chatgpt", "claude", "notebooklm"]
+  },
+  {
+    "id": "tool-github-copilot",
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "tagline": "The AI coding assistant embedded directly inside your IDE and GitHub workflow.",
+    "shortDescription": "Real-time code completions, multi-file agent edits, and pull-request reviews inside VS Code, JetBrains, and GitHub.",
+    "detailedDescription": "GitHub Copilot accelerates software development from first line to merged pull request. Offering inline autocomplete, chat-based debugging, multi-file Agent Mode, and automated PR summaries on GitHub.com, Copilot supports dozens of languages and lets teams switch between frontier models right inside their editor.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Pro $10/mo · Business $19/user/mo",
+    "websiteUrl": "https://github.com/features/copilot",
+    "domain": "github.com",
+    "brandColor": "#8B7CFF",
+    "featured": true,
+    "popularity": 96,
+    "addedAt": "2026-01-15",
+    "skillLevel": "Developer",
+    "features": [
+      "Low-latency inline code and test completions",
+      "Copilot Edits & Agent Mode across multiple workspace files",
+      "Multi-model selection inside VS Code and JetBrains",
+      "Automated pull request reviews and issue-to-PR workflows",
+      "Terminal CLI command suggestions and explanations"
+    ],
+    "useCases": [
+      "Eliminating boilerplate and accelerating unit test coverage",
+      "Explaining unfamiliar legacy repositories quickly",
+      "Automating repetitive refactoring across TypeScript and Python",
+      "Catching security or logic bugs during PR review"
+    ],
+    "advantages": [
+      "Native ecosystem fit for GitHub repositories and actions",
+      "Generous free tier for students and open-source maintainers",
+      "Supports VS Code, Neovim, Visual Studio, and JetBrains"
+    ],
+    "tags": ["ide", "autocomplete", "github", "developer", "agent"],
+    "similarSlugs": ["cursor", "windsurf", "v0-by-vercel"]
+  },
+  {
+    "id": "tool-canva",
+    "slug": "canva",
+    "name": "Canva Magic Studio",
+    "tagline": "Accessible AI-powered visual suite for presentations, social graphics, and brand kits.",
+    "shortDescription": "Design platform supercharged with Magic Design, background removal, AI copywriting, and instant resize.",
+    "detailedDescription": "Canva Magic Studio puts professional-grade graphic design within reach of non-designers and fast-moving marketing teams. From generating cohesive slide decks from a single prompt to erasing objects, expanding canvases, and adapting assets across social aspect ratios, Canva streamlines end-to-end visual publishing.",
+    "categoryId": "design",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Canva Pro $15/mo",
+    "websiteUrl": "https://www.canva.com",
+    "domain": "canva.com",
+    "brandColor": "#00C4CC",
+    "featured": true,
+    "popularity": 95,
+    "addedAt": "2026-01-18",
+    "skillLevel": "Beginner",
+    "features": [
+      "Magic Design to generate templates and decks from text",
+      "One-click background remover and Magic Eraser",
+      "Magic Switch to convert presentations into docs or social posts",
+      "Brand Kit enforcement for fonts, palettes, and logos",
+      "Built-in AI image & short video generation"
+    ],
+    "useCases": [
+      "Creating pitch decks, posters, and LinkedIn carousels",
+      "Producing consistent multi-channel marketing creatives",
+      "Quickly retouching product photos for e-commerce",
+      "Collaborative classroom and student group presentations"
+    ],
+    "advantages": [
+      "Zero learning curve with thousands of polished templates",
+      "All-in-one browser studio with real-time collaboration",
+      "Generous free tier for individuals and verified educators"
+    ],
+    "tags": ["design", "templates", "presentations", "social-media", "branding"],
+    "similarSlugs": ["figma-ai", "adobe-firefly", "gamma"]
+  },
+  {
+    "id": "tool-notion-ai",
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "tagline": "Intelligent workspace assistant embedded inside your docs, wikis, and databases.",
+    "shortDescription": "Ask Q&A across your entire Notion workspace, autofill database properties, and draft clean project docs.",
+    "detailedDescription": "Notion AI turns your team's scattered notes, wikis, and project trackers into an actionable knowledge base. Instead of switching tabs to an external chatbot, you can query across years of company docs, convert meeting transcripts into database tasks, and summarize complex roadmaps right where your work lives.",
+    "categoryId": "productivity",
+    "pricing": "Paid",
+    "pricingDetails": "AI add-on included in Business ($18/seat/mo) or +$10/mo",
+    "websiteUrl": "https://www.notion.com/product/ai",
+    "domain": "notion.so",
+    "brandColor": "#E2E8F0",
+    "featured": true,
+    "popularity": 93,
+    "addedAt": "2026-01-20",
+    "skillLevel": "All Levels",
+    "features": [
+      "Workspace Q&A with citations to internal Notion pages",
+      "AI autofill columns for summaries, tags, and action items",
+      "Inline drafting, tone adjustment, and translation",
+      "Connected search across Slack, Google Drive, and GitHub",
+      "Meeting note structuring and task extraction"
+    ],
+    "useCases": [
+      "Finding instant answers buried in engineering or HR wikis",
+      "Turning raw sprint notes into structured project updates",
+      "Automatically tagging and summarizing user feedback databases",
+      "Maintaining living documentation without manual busywork"
+    ],
+    "advantages": [
+      "Context-aware of your actual workspace permissions and docs",
+      "Eliminates copy-pasting between notes and AI tools",
+      "Scales cleanly from solo students to product teams"
+    ],
+    "tags": ["workspace", "knowledge-base", "notes", "databases", "team"],
+    "similarSlugs": ["granola", "zapier-central", "chatgpt"]
+  },
+  {
+    "id": "tool-perplexity",
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "tagline": "Real-time AI answer engine with transparent, verifiable web citations.",
+    "shortDescription": "Conversational search engine that synthesizes live web sources, academic papers, and market data with citations.",
+    "detailedDescription": "Perplexity replaces ten open browser tabs with concise, citation-backed answers synthesized in real time. With Deep Research mode, Focus filters for academic papers or financial filings, and Spaces for organizing ongoing investigations, Perplexity is built for anyone who needs accurate, verifiable facts fast.",
+    "categoryId": "research",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Pro $20/mo",
+    "websiteUrl": "https://www.perplexity.ai",
+    "domain": "perplexity.ai",
+    "brandColor": "#20B8CD",
+    "featured": true,
+    "popularity": 96,
+    "addedAt": "2026-01-22",
+    "skillLevel": "All Levels",
+    "features": [
+      "Inline numbered citations linking directly to primary sources",
+      "Deep Research autonomous multi-query report builder",
+      "Academic, Social, and SEC Filing search focus modes",
+      "Spaces for collaborative research threads and uploaded files",
+      "Switchable frontier models on Pro tier"
+    ],
+    "useCases": [
+      "Fact-checking claims and comparing technical documentation",
+      "Competitive intelligence and industry trend briefings",
+      "Literature discovery for university essays and papers",
+      "Fast daily news and developer ecosystem lookups"
+    ],
+    "advantages": [
+      "Every claim is grounded with clickable source links",
+      "Clean, ad-free reading experience",
+      "Significantly faster than manual multi-tab search"
+    ],
+    "tags": ["search", "citations", "research", "answers", "fact-check"],
+    "similarSlugs": ["elicit", "consensus", "gemini"]
+  },
+  {
+    "id": "tool-midjourney",
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "tagline": "Industry-leading generative image studio for cinematic aesthetics and art direction.",
+    "shortDescription": "Create photorealistic imagery, editorial illustrations, and cohesive visual concepts with unmatched artistic taste.",
+    "detailedDescription": "Midjourney is renowned for producing the richest lighting, composition, and texture quality in generative imagery. Its dedicated web studio offers style references, character consistency, inpainting, and moodboards—empowering art directors, game studios, and marketers to iterate visual concepts in seconds.",
+    "categoryId": "video-image",
+    "pricing": "Paid",
+    "pricingDetails": "Basic $10/mo · Standard $30/mo · Pro $60/mo",
+    "websiteUrl": "https://www.midjourney.com",
+    "domain": "midjourney.com",
+    "brandColor": "#9B8CFF",
+    "featured": true,
+    "popularity": 95,
+    "addedAt": "2026-01-25",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Dedicated web editor with inpainting, zoom, and pan",
+      "Style Reference (--sref) and Character Reference consistency",
+      "Moodboards to train personalized aesthetic directions",
+      "High-resolution upscaling and aspect ratio control",
+      "Rapid 4-grid concept exploration"
+    ],
+    "useCases": [
+      "Art direction and moodboarding for brand campaigns",
+      "Hero illustrations for SaaS landing pages and blogs",
+      "Concept art for games, film storyboards, and packaging",
+      "Editorial photography lookbooks and print visuals"
+    ],
+    "advantages": [
+      "Best-in-class lighting, composition, and visual polish",
+      "Strong community showcase for prompt inspiration",
+      "Clean web workspace with organized folders"
+    ],
+    "tags": ["image-generation", "art", "photography", "concept-art", "creative"],
+    "similarSlugs": ["adobe-firefly", "ideogram", "runway"]
+  },
+  {
+    "id": "tool-cursor",
+    "slug": "cursor",
+    "name": "Cursor",
+    "tagline": "The AI-first code editor built for multi-file engineering at flow-state speed.",
+    "shortDescription": "Fork of VS Code featuring predictive Tab edits, codebase-wide Composer agents, and natural-language diffs.",
+    "detailedDescription": "Cursor reimagines the code editor around AI collaboration from the ground up. Beyond smart autocomplete, Cursor's Tab model predicts your next multi-line edit and cursor jump, while its Agent mode reads your entire repository, runs terminal commands, fixes lint errors, and ships features across dozens of files.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Hobby Free · Pro $20/mo · Business $40/user/mo",
+    "websiteUrl": "https://www.cursor.com",
+    "domain": "cursor.com",
+    "brandColor": "#8B7CFF",
+    "featured": false,
+    "popularity": 96,
+    "addedAt": "2026-02-01",
+    "skillLevel": "Developer",
+    "features": [
+      "Predictive Tab completion across multiple lines and files",
+      "Autonomous Agent mode with terminal and test execution",
+      "Full-repo semantic indexing and @docs context mentions",
+      "Inline Cmd+K targeted code generation and refactoring",
+      "Seamless import of existing VS Code extensions and keybindings"
+    ],
+    "useCases": [
+      "Shipping full-stack React, TypeScript, and backend features rapidly",
+      "Refactoring complex legacy modules with instant diff review",
+      "Debugging stack traces and failing CI tests interactively",
+      "Building startup MVPs with minimal boilerplate friction"
+    ],
+    "advantages": [
+      "Best-in-class multi-file editing ergonomics",
+      "Familiar VS Code interface with zero migration pain",
+      "Supports Privacy Mode for enterprise repositories"
+    ],
+    "tags": ["ide", "vscode", "agent", "typescript", "coding"],
+    "similarSlugs": ["windsurf", "github-copilot", "v0-by-vercel"]
+  },
+  {
+    "id": "tool-v0",
+    "slug": "v0-by-vercel",
+    "name": "v0 by Vercel",
+    "tagline": "Generate production-ready React, Tailwind, and shadcn/ui interfaces from prompts.",
+    "shortDescription": "Vercel's generative UI builder that turns text prompts or screenshots into interactive React & Next.js apps.",
+    "detailedDescription": "v0 by Vercel bridges the gap between product idea and live frontend code. Describe a dashboard, landing page, or SaaS pricing matrix—or upload a Figma screenshot—and v0 generates clean Tailwind CSS and shadcn/ui React components with live interactive previews and one-click deployment to Vercel.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Premium $20/mo · Team $30/user/mo",
+    "websiteUrl": "https://v0.dev",
+    "domain": "v0.dev",
+    "brandColor": "#E5E7EB",
+    "featured": false,
+    "popularity": 91,
+    "addedAt": "2026-02-03",
+    "skillLevel": "All Levels",
+    "features": [
+      "Prompt-to-React & Tailwind CSS component generation",
+      "Interactive live sandbox with responsive viewport toggles",
+      "Screenshot and Figma design-to-code conversion",
+      "Built-in shadcn/ui and Lucide icon styling",
+      "Direct CLI sync and one-click Vercel deployment"
+    ],
+    "useCases": [
+      "Prototyping SaaS dashboards and onboarding flows in minutes",
+      "Converting static wireframes into working React code",
+      "Iterating UI component states visually with stakeholders",
+      "Bootstrapping Next.js starter templates"
+    ],
+    "advantages": [
+      "Outputs clean, idiomatic Tailwind and React code",
+      "Instant live preview without local setup",
+      "High aesthetic baseline inspired by modern Vercel UI"
+    ],
+    "tags": ["ui", "react", "tailwind", "vercel", "frontend"],
+    "similarSlugs": ["bolt-new", "lovable", "cursor"]
+  },
+  {
+    "id": "tool-windsurf",
+    "slug": "windsurf",
+    "name": "Windsurf",
+    "tagline": "Agentic IDE powered by Cascade for deep, continuous codebase awareness.",
+    "shortDescription": "AI code editor featuring Cascade flows that reason across edits, terminal state, and live previews.",
+    "detailedDescription": "Built by Codeium, Windsurf combines fast Supercomplete suggestions with Cascade, a deeply context-aware agent that tracks every edit you make manually and picks up right where you left off. Designed for smooth flow states, it keeps large codebases fast and approachable.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Pro $15/mo",
+    "websiteUrl": "https://windsurf.com",
+    "domain": "windsurf.com",
+    "brandColor": "#09B6A2",
+    "featured": false,
+    "popularity": 88,
+    "addedAt": "2026-02-05",
+    "skillLevel": "Developer",
+    "features": [
+      "Cascade agent with real-time awareness of user edits",
+      "Fast multi-line Supercomplete and next-action prediction",
+      "Built-in web preview with element click-to-edit",
+      "Automated command execution and error recovery",
+      "Cross-file dependency tracing"
+    ],
+    "useCases": [
+      "Co-building web applications with live browser feedback",
+      "Navigating large monorepos and microservice boundaries",
+      "Automated test generation and lint cleanup",
+      "Rapid full-stack feature iteration"
+    ],
+    "advantages": [
+      "Competitive pricing with generous free credits",
+      "Smooth synchronization between manual and AI edits",
+      "Clean, uncluttered developer interface"
+    ],
+    "tags": ["ide", "cascade", "agent", "autocomplete", "developer"],
+    "similarSlugs": ["cursor", "github-copilot", "replit-agent"]
+  },
+  {
+    "id": "tool-replit-agent",
+    "slug": "replit-agent",
+    "name": "Replit Agent",
+    "tagline": "Go from natural language idea to deployed full-stack app in your browser.",
+    "shortDescription": "Cloud development environment with an autonomous agent that sets up databases, APIs, and live hosting.",
+    "detailedDescription": "Replit Agent removes local environment setup completely. Describe the web app, internal tool, or automation you want, and Replit Agent plans the architecture, installs packages, provisions PostgreSQL, builds the UI, and deploys it to a shareable live URL in minutes.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Starter Free · Replit Core $20/mo",
+    "websiteUrl": "https://replit.com",
+    "domain": "replit.com",
+    "brandColor": "#F26207",
+    "featured": false,
+    "popularity": 87,
+    "addedAt": "2026-02-06",
+    "skillLevel": "Beginner",
+    "features": [
+      "Autonomous planning, coding, and debugging in cloud",
+      "Instant PostgreSQL database and auth provisioning",
+      "Zero-config live cloud deployments",
+      "Multiplayer browser IDE for real-time collaboration",
+      "Mobile app support for building on the go"
+    ],
+    "useCases": [
+      "Hackathon prototypes and weekend SaaS experiments",
+      "Building custom internal dashboards without DevOps setup",
+      "Teaching students full-stack development in the browser",
+      "Testing APIs and webhooks immediately on live URLs"
+    ],
+    "advantages": [
+      "Zero local installation or Docker headaches",
+      "Built-in hosting, secrets manager, and database",
+      "Approachable for founders and non-traditional coders"
+    ],
+    "tags": ["cloud-ide", "deployment", "full-stack", "no-setup", "agent"],
+    "similarSlugs": ["bolt-new", "lovable", "v0-by-vercel"]
+  },
+  {
+    "id": "tool-bolt-new",
+    "slug": "bolt-new",
+    "name": "Bolt.new",
+    "tagline": "Prompt, run, edit, and deploy full-stack web apps directly in browser WebContainers.",
+    "shortDescription": "StackBlitz-powered AI app builder running full Node.js environments inside your browser tab.",
+    "detailedDescription": "Bolt.new lets you prompt entire React, Astro, Next.js, or Vue applications while running an authentic Node.js runtime directly in your browser via WebContainers. Edit files manually or via AI, install npm packages instantly, inspect console errors, and publish to Netlify with one click.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Free daily tokens · Pro from $20/mo",
+    "websiteUrl": "https://bolt.new",
+    "domain": "bolt.new",
+    "brandColor": "#648BFF",
+    "featured": false,
+    "popularity": 89,
+    "addedAt": "2026-02-08",
+    "skillLevel": "All Levels",
+    "features": [
+      "In-browser Node.js WebContainer execution",
+      "Automatic npm package installation and error fixing",
+      "Full source code inspection and manual IDE editing",
+      "One-click production deployment",
+      "Figma import and mobile app templates via Expo"
+    ],
+    "useCases": [
+      "Rapidly validating startup landing pages and SaaS tools",
+      "Creating interactive client demos in under ten minutes",
+      "Generating Expo mobile prototypes from prompts",
+      "Exporting clean source code to GitHub"
+    ],
+    "advantages": [
+      "Instant browser startup with zero cloud VM cold starts",
+      "Transparent file tree and terminal access",
+      "Great balance of visual speed and code ownership"
+    ],
+    "tags": ["webcontainers", "app-builder", "react", "prototyping", "fullstack"],
+    "similarSlugs": ["lovable", "v0-by-vercel", "replit-agent"]
+  },
+  {
+    "id": "tool-lovable",
+    "slug": "lovable",
+    "name": "Lovable",
+    "tagline": "Full-stack AI software engineer for founders, designers, and product teams.",
+    "shortDescription": "Build polished web apps with Supabase backends, authentication, and two-way GitHub sync.",
+    "detailedDescription": "Lovable transforms plain English product descriptions into aesthetically refined React web applications wired with Supabase databases, user authentication, and Stripe payments. Its visual element selector and two-way GitHub sync make it effortless to iterate alongside engineers.",
+    "categoryId": "coding",
+    "pricing": "Freemium",
+    "pricingDetails": "Free daily limit · Starter $20/mo · Launch $50/mo",
+    "websiteUrl": "https://lovable.dev",
+    "domain": "lovable.dev",
+    "brandColor": "#FF5C8A",
+    "featured": false,
+    "popularity": 90,
+    "addedAt": "2026-02-10",
+    "skillLevel": "Beginner",
+    "features": [
+      "Native Supabase auth, database, and edge function wiring",
+      "Two-way GitHub repository synchronization",
+      "Point-and-click visual UI element editing",
+      "Polished default typography and Tailwind layouts",
+      "One-click custom domain publishing"
+    ],
+    "useCases": [
+      "Launching customer portals and SaaS MVPs without boilerplate",
+      "Allowing product designers to ship working interactive apps",
+      "Building internal CRM or inventory tools on Supabase",
+      "Iterating quickly on user-tested prototypes"
+    ],
+    "advantages": [
+      "Produces remarkably clean default UI polish",
+      "Seamless handoff to engineering via GitHub sync",
+      "Strong Supabase integration out of the box"
+    ],
+    "tags": ["mvp", "supabase", "no-code", "react", "product"],
+    "similarSlugs": ["bolt-new", "v0-by-vercel", "replit-agent"]
+  },
+  {
+    "id": "tool-khanmigo",
+    "slug": "khanmigo",
+    "name": "Khanmigo",
+    "tagline": "Socratic AI tutor and teacher assistant crafted by Khan Academy.",
+    "shortDescription": "Guided learning tutor that nudges students to think critically rather than simply giving away answers.",
+    "detailedDescription": "Khanmigo brings responsible, pedagogically sound AI into K–12 and college learning. Built on Khan Academy's trusted curriculum, it guides students step by step through algebra, calculus, coding, and essay planning while equipping teachers with lesson planners, rubric generators, and progress insights.",
+    "categoryId": "education",
+    "pricing": "Freemium",
+    "pricingDetails": "Free for teachers · Learner plan $4/mo",
+    "websiteUrl": "https://www.khanmigo.ai",
+    "domain": "khanmigo.ai",
+    "brandColor": "#1865F2",
+    "featured": false,
+    "popularity": 84,
+    "addedAt": "2026-02-11",
+    "skillLevel": "Beginner",
+    "features": [
+      "Socratic questioning that avoids handing out direct homework answers",
+      "Math, science, humanities, and AP exam coaching",
+      "Teacher toolkit for lesson plans, exit tickets, and rubrics",
+      "Safety guardrails and parent/teacher oversight",
+      "Interactive writing coach and historical character debates"
+    ],
+    "useCases": [
+      "Helping students work through tricky math proofs step by step",
+      "Generating differentiated classroom lesson plans in minutes",
+      "Practicing debate and literary analysis interactively",
+      "Self-paced STEM exam preparation"
+    ],
+    "advantages": [
+      "Designed by educators for genuine comprehension",
+      "Extremely affordable pricing and free teacher access",
+      "High trust and student safety standards"
+    ],
+    "tags": ["tutor", "socratic", "math", "teachers", "study"],
+    "similarSlugs": ["notebooklm", "quizlet-ai", "duolingo-max"]
+  },
+  {
+    "id": "tool-notebooklm",
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "tagline": "Source-grounded AI research notebook that turns your readings into briefings & podcasts.",
+    "shortDescription": "Upload PDFs, Google Docs, and YouTube links to study with grounded Q&A, study guides, and Audio Overviews.",
+    "detailedDescription": "Google's NotebookLM acts as a personalized research assistant strictly grounded in the sources you upload. Create study guides, timelines, and mind maps from textbooks or research papers—or generate surprisingly engaging two-host Audio Overviews that let you listen and even interrupt with questions.",
+    "categoryId": "education",
+    "pricing": "Free",
+    "pricingDetails": "Free · NotebookLM Plus via Google AI Pro",
+    "websiteUrl": "https://notebooklm.google.com",
+    "domain": "notebooklm.google.com",
+    "brandColor": "#648BFF",
+    "featured": false,
+    "popularity": 94,
+    "addedAt": "2026-02-12",
+    "skillLevel": "All Levels",
+    "features": [
+      "Strictly source-grounded answers with exact passage citations",
+      "Audio Overviews turning dense readings into conversational podcasts",
+      "One-click study guides, FAQs, glossaries, and mind maps",
+      "Supports PDFs, web URLs, Google Slides, Docs, and YouTube videos",
+      "Interactive audio mode to ask hosts follow-up questions"
+    ],
+    "useCases": [
+      "Preparing for university exams from lecture slides and textbooks",
+      "Digesting dense technical papers during commutes via Audio Overviews",
+      "Organizing thesis research across dozens of primary sources",
+      "Onboarding onto new company documentation rapidly"
+    ],
+    "advantages": [
+      "Virtually eliminates hallucinations by sticking to uploaded sources",
+      "Completely free core experience with generous limits",
+      "Audio Overviews make heavy reading genuinely enjoyable"
+    ],
+    "tags": ["study", "audio-overview", "pdfs", "citations", "google"],
+    "similarSlugs": ["perplexity", "elicit", "khanmigo"]
+  },
+  {
+    "id": "tool-duolingo-max",
+    "slug": "duolingo-max",
+    "name": "Duolingo Max",
+    "tagline": "AI-powered immersive language conversation and personalized mistake explanations.",
+    "shortDescription": "Practice real-world speaking roleplays and get instant grammar breakdowns tailored to your mistakes.",
+    "detailedDescription": "Duolingo Max pairs the world's most popular gamified language platform with conversational AI. Learners can jump into realistic video-call speaking scenarios—from ordering coffee in Paris to checking into a Tokyo hotel—and tap 'Explain My Answer' anytime a grammar rule feels unclear.",
+    "categoryId": "education",
+    "pricing": "Paid",
+    "pricingDetails": "Included in Duolingo Max ($29.99/mo or annual discount)",
+    "websiteUrl": "https://www.duolingo.com",
+    "domain": "duolingo.com",
+    "brandColor": "#58CC02",
+    "featured": false,
+    "popularity": 83,
+    "addedAt": "2026-02-14",
+    "skillLevel": "Beginner",
+    "features": [
+      "Video Call with Lily for realistic spoken dialogue practice",
+      "Roleplay scenarios adapted to everyday travel and work",
+      "Explain My Answer contextual grammar tutor",
+      "Adaptive difficulty matching your current proficiency",
+      "Gamified streaks and spaced repetition memory tracking"
+    ],
+    "useCases": [
+      "Overcoming speaking anxiety before international travel",
+      "Understanding subtle verb conjugations and idiom usage",
+      "Building a consistent 15-minute daily language habit",
+      "Supplementing classroom foreign-language coursework"
+    ],
+    "advantages": [
+      "Low-pressure conversational speaking practice anytime",
+      "Immediate feedback directly inside lessons",
+      "Engaging UX keeps learners consistent"
+    ],
+    "tags": ["languages", "speaking", "tutor", "mobile", "learning"],
+    "similarSlugs": ["khanmigo", "quizlet-ai", "chatgpt"]
+  },
+  {
+    "id": "tool-quizlet-ai",
+    "slug": "quizlet-ai",
+    "name": "Quizlet AI",
+    "tagline": "Transform lecture notes into adaptive flashcards, practice tests, and Q-Chat drills.",
+    "shortDescription": "AI study suite converting PDFs and class notes into interactive quizzes, memory aids, and spaced repetition.",
+    "detailedDescription": "Quizlet AI automates the tedious setup of exam preparation. Upload class outlines or textbook chapters and Magic Notes instantly generates summary sheets, flashcard decks, and realistic practice tests—adapting your study cadence to focus hardest on concepts you frequently miss.",
+    "categoryId": "education",
+    "pricing": "Freemium",
+    "pricingDetails": "Free core · Quizlet Plus $7.99/mo",
+    "websiteUrl": "https://quizlet.com",
+    "domain": "quizlet.com",
+    "brandColor": "#4255FF",
+    "featured": false,
+    "popularity": 81,
+    "addedAt": "2026-02-15",
+    "skillLevel": "Beginner",
+    "features": [
+      "Magic Notes: instant outlines and flashcards from uploaded docs",
+      "Adaptive Practice Tests mimicking real exam formats",
+      "Q-Chat AI tutor for conversational concept checks",
+      "Spaced repetition scheduling for long-term retention",
+      "Millions of community-curated subject decks"
+    ],
+    "useCases": [
+      "Memorizing medical, biology, or law terminology quickly",
+      "Generating mock midterms from messy lecture slides",
+      "Collaborative study groups sharing flashcard decks",
+      "Last-week high-yield revision sprints"
+    ],
+    "advantages": [
+      "Cuts flashcard creation time from hours to seconds",
+      "Affordable student pricing",
+      "Battle-tested mobile study modes"
+    ],
+    "tags": ["flashcards", "exams", "students", "notes", "memory"],
+    "similarSlugs": ["notebooklm", "khanmigo", "duolingo-max"]
+  },
+  {
+    "id": "tool-figma-ai",
+    "slug": "figma-ai",
+    "name": "Figma AI",
+    "tagline": "Accelerate UI exploration, prototyping, and design system cleanup inside Figma.",
+    "shortDescription": "Native AI tools in Figma for first-draft UI layouts, smart layer renaming, realistic copy, and asset search.",
+    "detailedDescription": "Figma AI weaves practical intelligence directly into the industry-standard interface design canvas. Generate exploratory UI screens to break blank-canvas paralysis, populate tables with realistic data instead of Lorem Ipsum, auto-wire prototype interactions, and locate matching components across sprawling design libraries.",
+    "categoryId": "design",
+    "pricing": "Freemium",
+    "pricingDetails": "Starter Free · Professional $15/editor/mo",
+    "websiteUrl": "https://www.figma.com/ai",
+    "domain": "figma.com",
+    "brandColor": "#A259FF",
+    "featured": false,
+    "popularity": 92,
+    "addedAt": "2026-02-16",
+    "skillLevel": "Intermediate",
+    "features": [
+      "First Draft UI screen generation from text descriptions",
+      "Visual & asset search across large team design systems",
+      "One-click smart layer naming and Auto Layout cleanup",
+      "Context-aware realistic copy replacement & translation",
+      "Automated prototype flow linking"
+    ],
+    "useCases": [
+      "Exploring multiple dashboard layout directions before deep design",
+      "Populating complex data tables with realistic user profiles",
+      "Cleaning up messy handoff files before developer Dev Mode",
+      "Translating localized app screens in seconds"
+    ],
+    "advantages": [
+      "Works natively inside existing Figma design systems",
+      "Saves tedious manual layer naming and dummy text work",
+      "Seamless Dev Mode handoff for engineering teams"
+    ],
+    "tags": ["ui-ux", "prototyping", "design-systems", "wireframes", "product-design"],
+    "similarSlugs": ["framer-ai", "canva", "v0-by-vercel"]
+  },
+  {
+    "id": "tool-adobe-firefly",
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "tagline": "Commercially safe generative imagery, Generative Fill, and vector recoloring.",
+    "shortDescription": "Enterprise-safe creative AI integrated into Photoshop and Illustrator for clean editing and commercial assets.",
+    "detailedDescription": "Adobe Firefly is trained on licensed Adobe Stock and public-domain content, making it a go-to choice for agencies and enterprise brands concerned about copyright safety. Inside Photoshop and the Firefly web app, designers can seamlessly extend backdrops, swap wardrobe or lighting, and recolor SVG artwork.",
+    "categoryId": "design",
+    "pricing": "Freemium",
+    "pricingDetails": "Free monthly credits · Standard $9.99/mo · Creative Cloud",
+    "websiteUrl": "https://firefly.adobe.com",
+    "domain": "adobe.com",
+    "brandColor": "#FF3B30",
+    "featured": false,
+    "popularity": 88,
+    "addedAt": "2026-02-18",
+    "skillLevel": "All Levels",
+    "features": [
+      "Commercially safe training dataset for client work",
+      "Generative Fill and Generative Expand in Photoshop",
+      "Vector text-to-SVG and instant palette recoloring in Illustrator",
+      "Structure & Style reference matching",
+      "Text-to-Video B-roll generation in Premiere workflows"
+    ],
+    "useCases": [
+      "Extending studio product photos for wide hero banners",
+      "Removing distractions and relighting commercial photography",
+      "Exploring colorways on vector illustrations and packaging",
+      "Creating brand-safe campaign assets for enterprise clients"
+    ],
+    "advantages": [
+      "IP indemnification peace of mind for commercial teams",
+      "Unmatched integration with Photoshop & Illustrator layers",
+      "Clean, controllable prompt parameters"
+    ],
+    "tags": ["photoshop", "vectors", "commercial-safe", "retouching", "adobe"],
+    "similarSlugs": ["midjourney", "canva", "ideogram"]
+  },
+  {
+    "id": "tool-framer-ai",
+    "slug": "framer-ai",
+    "name": "Framer AI",
+    "tagline": "Design, translate, and publish high-craft interactive websites without engineering bottlenecks.",
+    "shortDescription": "Visual web builder with AI wireframing, copy rewriting, localization, and fluid motion physics.",
+    "detailedDescription": "Framer is the canvas of choice for startups crafting Linear- and Vercel-caliber marketing sites. Its built-in AI tools accelerate page scaffolding, rewrite headlines in brand voice, and localize entire multi-page sites into dozens of languages while preserving responsive breakpoints and smooth animations.",
+    "categoryId": "design",
+    "pricing": "Freemium",
+    "pricingDetails": "Free hobby tier · Mini $5/mo · Pro $30/mo",
+    "websiteUrl": "https://www.framer.com",
+    "domain": "framer.com",
+    "brandColor": "#648BFF",
+    "featured": false,
+    "popularity": 89,
+    "addedAt": "2026-02-19",
+    "skillLevel": "Intermediate",
+    "features": [
+      "AI page layout wireframer and style theme generator",
+      "Built-in multi-language site localization",
+      "Inline copy enhancer and tone rewriter",
+      "High-FPS scroll effects and spring micro-interactions",
+      "Instant global CDN hosting and CMS collections"
+    ],
+    "useCases": [
+      "Launching polished SaaS product homepages in days",
+      "Localizing startup marketing sites for global markets",
+      "Building interactive design portfolios with custom motion",
+      "Running fast A/B landing page experiments without dev sprints"
+    ],
+    "advantages": [
+      "Studio-grade typography and motion defaults",
+      "Feels native to Figma users",
+      "Fast SEO-ready static hosting included"
+    ],
+    "tags": ["web-design", "landing-pages", "motion", "no-code", "localization"],
+    "similarSlugs": ["figma-ai", "canva", "v0-by-vercel"]
+  },
+  {
+    "id": "tool-ideogram",
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "tagline": "Generative image platform famed for crisp, accurate typography inside artwork.",
+    "shortDescription": "Generate posters, logos, merch graphics, and realistic visuals with legible rendered text.",
+    "detailedDescription": "Where most image models scramble letters, Ideogram renders clean, stylized typography directly inside posters, book covers, UI mockups, and apparel graphics. Its Canvas editor combines prompt magic, batch generation, and seamless remixing for rapid creative iteration.",
+    "categoryId": "design",
+    "pricing": "Freemium",
+    "pricingDetails": "Free weekly credits · Basic $8/mo · Plus $20/mo",
+    "websiteUrl": "https://ideogram.ai",
+    "domain": "ideogram.ai",
+    "brandColor": "#A87CFF",
+    "featured": false,
+    "popularity": 85,
+    "addedAt": "2026-02-20",
+    "skillLevel": "Beginner",
+    "features": [
+      "Best-in-class text rendering inside generated images",
+      "Canvas workspace for outpainting and selective edits",
+      "Magic Prompt enhancer for richer art direction",
+      "Consistent style palettes and color constraints",
+      "Transparent PNG cutout export on paid plans"
+    ],
+    "useCases": [
+      "Designing event posters, album covers, and YouTube thumbnails",
+      "Ideating emblem concepts, wordmarks, and T-shirt graphics",
+      "Producing social campaign visuals with embedded headlines",
+      "Creating stylized editorial illustrations quickly"
+    ],
+    "advantages": [
+      "Solves AI's toughest challenge—accurate lettering",
+      "Generous free tier to test concepts",
+      "Fast generation and clean web interface"
+    ],
+    "tags": ["typography", "posters", "logos", "image-generation", "graphics"],
+    "similarSlugs": ["midjourney", "adobe-firefly", "canva"]
+  },
+  {
+    "id": "tool-zapier-central",
+    "slug": "zapier-central",
+    "name": "Zapier Agents",
+    "tagline": "Build autonomous AI workflows connected to 7,000+ SaaS apps with zero code.",
+    "shortDescription": "Connect AI agents to Gmail, Slack, HubSpot, and Notion to triage leads, summarize tickets, and sync data.",
+    "detailedDescription": "Zapier Agents extends classic if-this-then-that automation with natural-language reasoning. Teach an agent in plain English to watch incoming support emails, look up customer context in your CRM, draft tailored replies, and log structured updates in Slack or Google Sheets automatically.",
+    "categoryId": "productivity",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Pro from $19.99/mo",
+    "websiteUrl": "https://zapier.com/agents",
+    "domain": "zapier.com",
+    "brandColor": "#FF4F00",
+    "featured": false,
+    "popularity": 87,
+    "addedAt": "2026-02-21",
+    "skillLevel": "All Levels",
+    "features": [
+      "Access to 7,000+ app integrations via Zapier actions",
+      "Natural-language agent instructions and trigger rules",
+      "Live data source syncing with Docs, Notion, and Airtable",
+      "Human-in-the-loop approval steps before sending emails",
+      "Built-in AI formatter and classifier steps"
+    ],
+    "useCases": [
+      "Enriching and routing inbound sales leads automatically",
+      "Summarizing daily customer support trends into Slack",
+      "Extracting invoice line items from email attachments to Sheets",
+      "Automating weekly team status digests"
+    ],
+    "advantages": [
+      "Unmatched breadth of native SaaS connectors",
+      "No-code setup accessible to ops and marketing teams",
+      "Reliable enterprise execution logs and retries"
+    ],
+    "tags": ["automation", "workflows", "integrations", "no-code", "agents"],
+    "similarSlugs": ["make-ai", "notion-ai", "hubspot-breeze"]
+  },
+  {
+    "id": "tool-make-ai",
+    "slug": "make-ai",
+    "name": "Make",
+    "tagline": "Visual automation canvas with AI routers, webhooks, and custom LLM pipelines.",
+    "shortDescription": "Design branching visual automations combining OpenAI, Anthropic, APIs, and databases at low cost.",
+    "detailedDescription": "Make (formerly Integromat) offers a powerful drag-and-drop scenario builder for orchestrating multi-step AI pipelines. Chain webhooks, JSON parsers, vector searches, and LLM calls with visual error handling and granular data mapping—often at a fraction of traditional automation costs.",
+    "categoryId": "productivity",
+    "pricing": "Freemium",
+    "pricingDetails": "Free 1,000 ops/mo · Core $9/mo · Pro $16/mo",
+    "websiteUrl": "https://www.make.com",
+    "domain": "make.com",
+    "brandColor": "#8B7CFF",
+    "featured": false,
+    "popularity": 85,
+    "addedAt": "2026-02-22",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Visual flowchart builder with routers, iterators, and filters",
+      "Native modules for OpenAI, Claude, Gemini, and Perplexity",
+      "Custom HTTP/Webhook requests for any REST or GraphQL API",
+      "Built-in AI Assistant to scaffold scenarios from prompts",
+      "Real-time execution inspector showing every payload"
+    ],
+    "useCases": [
+      "Building automated SEO content and social publishing pipelines",
+      "Syncing CRM deals with AI-generated onboarding packets",
+      "Processing webhook events through structured LLM extraction",
+      "Automating e-commerce order tagging and support triage"
+    ],
+    "advantages": [
+      "Highly visual debugging for complex branching logic",
+      "Very cost-effective per operation at scale",
+      "Flexible enough for both ops pros and developers"
+    ],
+    "tags": ["automation", "visual-builder", "webhooks", "pipelines", "llm"],
+    "similarSlugs": ["zapier-central", "notion-ai", "raycast-ai"]
+  },
+  {
+    "id": "tool-raycast-ai",
+    "slug": "raycast-ai",
+    "name": "Raycast AI",
+    "tagline": "Keyboard-first macOS & Windows launcher with instant AI commands and custom extensions.",
+    "shortDescription": "Summon AI anywhere with a keystroke to rewrite text, explain code, query tabs, and run quick commands.",
+    "detailedDescription": "Raycast AI brings frontier models out of browser tabs and into a razor-fast command palette. Highlight any text to fix grammar, translate, or refactor code; trigger custom AI Commands bound to hotkeys; or chat across multiple models without breaking keyboard flow.",
+    "categoryId": "productivity",
+    "pricing": "Freemium",
+    "pricingDetails": "Free launcher · Pro + AI $8–$16/mo",
+    "websiteUrl": "https://www.raycast.com/pro",
+    "domain": "raycast.com",
+    "brandColor": "#FF6363",
+    "featured": false,
+    "popularity": 89,
+    "addedAt": "2026-02-24",
+    "skillLevel": "All Levels",
+    "features": [
+      "Global hotkey Quick AI for sub-second lookups",
+      "Custom AI Commands that act on selected text or clipboard",
+      "Multi-model access (GPT, Claude, Gemini, local Ollama)",
+      "AI Extensions that interact with Linear, GitHub, and Calendar",
+      "Cloud sync for prompts, snippets, and preferences"
+    ],
+    "useCases": [
+      "Polishing Slack messages and emails right inside the app",
+      "Converting natural language into shell commands or regex",
+      "Summarizing clipboard articles without opening a browser",
+      "Querying Linear issues or Jira tickets from the launcher"
+    ],
+    "advantages": [
+      "Blazingly fast native performance and Raycast UX craft",
+      "Replaces dozens of separate browser tabs",
+      "Supports Bring-Your-Own-Key and local models"
+    ],
+    "tags": ["launcher", "desktop", "keyboard", "shortcuts", "productivity"],
+    "similarSlugs": ["granola", "notion-ai", "cursor"]
+  },
+  {
+    "id": "tool-granola",
+    "slug": "granola",
+    "name": "Granola",
+    "tagline": "The AI notepad for back-to-back meetings—with zero awkward meeting bots.",
+    "shortDescription": "Captures system audio privately while you jot rough bullets, turning them into crisp, structured notes.",
+    "detailedDescription": "Granola takes a refreshingly understated approach to meeting AI: instead of joining your Zoom or Meet call as an intrusive bot, it transcribes device audio locally and blends the transcript with your own brief handwritten notes. The result reads like your sharpest thinking—structured into decisions, owners, and follow-ups.",
+    "categoryId": "productivity",
+    "pricing": "Freemium",
+    "pricingDetails": "Free trial meetings · Individual $18/mo",
+    "websiteUrl": "https://www.granola.ai",
+    "domain": "granola.ai",
+    "brandColor": "#4ADE80",
+    "featured": false,
+    "popularity": 86,
+    "addedAt": "2026-02-25",
+    "skillLevel": "All Levels",
+    "features": [
+      "Bot-free audio capture across Zoom, Meet, Teams, and Slack",
+      "Blends your personal rough notes with full call context",
+      "Custom templates for 1:1s, user interviews, and sales discovery",
+      "Ask AI across past meetings to recall decisions",
+      "One-click sharing to Notion, Slack, and Linear"
+    ],
+    "useCases": [
+      "Product managers capturing crisp user research insights",
+      "Founders staying present during investor and hiring calls",
+      "Sales teams extracting MEDDPICC criteria effortlessly",
+      "Engineering leads tracking architecture call action items"
+    ],
+    "advantages": [
+      "No awkward recording bots joining client calls",
+      "Preserves your own emphasis instead of generic summaries",
+      "Minimal, distraction-free writing interface"
+    ],
+    "tags": ["meetings", "notes", "transcription", "product", "calendar"],
+    "similarSlugs": ["otter-ai", "notion-ai", "raycast-ai"]
+  },
+  {
+    "id": "tool-grammarly",
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "tagline": "Ubiquitous AI writing partner for clarity, tone, and error-free communication.",
+    "shortDescription": "Real-time grammar, clarity rewrites, tone calibration, and citation checks across every app you type in.",
+    "detailedDescription": "Grammarly helps millions write with confidence across email, browsers, docs, and desktop apps. Combining deep linguistic rules with generative rewrites, it catches subtle passive voice, adjusts formality for executive audiences, enforces company style guides, and detects plagiarism or AI-sounding phrasing.",
+    "categoryId": "writing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Pro $12/mo (billed annually)",
+    "websiteUrl": "https://www.grammarly.com",
+    "domain": "grammarly.com",
+    "brandColor": "#15C39A",
+    "featured": false,
+    "popularity": 92,
+    "addedAt": "2026-02-26",
+    "skillLevel": "All Levels",
+    "features": [
+      "Cross-app real-time spelling, grammar, and punctuation checks",
+      "Full-sentence clarity rewrites and conciseness suggestions",
+      "Tone detector & audience-tailored rewriting",
+      "Brand style guides and team snippets",
+      "Plagiarism & citation formatting assistance"
+    ],
+    "useCases": [
+      "Polishing client proposals, resumes, and academic essays",
+      "Ensuring non-native English writers sound natural and crisp",
+      "Maintaining unified terminology across support and marketing teams",
+      "Trimming wordy reports into scannable executive memos"
+    ],
+    "advantages": [
+      "Works natively inside Gmail, Word, Docs, Slack, and browsers",
+      "Unobtrusive inline suggestions without switching tools",
+      "Trusted enterprise security and privacy controls"
+    ],
+    "tags": ["editing", "grammar", "proofreading", "tone", "writing"],
+    "similarSlugs": ["claude", "jasper", "copy-ai"]
+  },
+  {
+    "id": "tool-jasper",
+    "slug": "jasper",
+    "name": "Jasper",
+    "tagline": "Enterprise AI marketing & editorial platform trained on your brand voice.",
+    "shortDescription": "Create multi-channel campaigns, long-form blogs, and on-brand copy guided by centralized brand guidelines.",
+    "detailedDescription": "Jasper is purpose-built for content and marketing teams that need scale without losing brand consistency. Upload style guides, product facts, and audience personas into Jasper IQ, then collaborate in its studio to turn a single product brief into blog posts, ad variations, and email sequences.",
+    "categoryId": "writing",
+    "pricing": "Paid",
+    "pricingDetails": "Creator $49/mo · Pro $69/seat/mo · Business custom",
+    "websiteUrl": "https://www.jasper.ai",
+    "domain": "jasper.ai",
+    "brandColor": "#8B7CFF",
+    "featured": false,
+    "popularity": 82,
+    "addedAt": "2026-02-27",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Brand Voice & Knowledge Base memory across campaigns",
+      "Multi-asset campaign generation from a single brief",
+      "Visual Studio & AI image generation for blog headers",
+      "SEO mode and SurferSEO integration",
+      "Team approval workflows and enterprise guardrails"
+    ],
+    "useCases": [
+      "Scaling product launch kits across blog, email, and social",
+      "Keeping distributed agency writers aligned to client voice",
+      "Repurposing webinars and whitepapers into editorial articles",
+      "Generating dozens of localized ad copy variants"
+    ],
+    "advantages": [
+      "Strong focus on repeatable marketing team workflows",
+      "Consistent brand voice adherence across outputs",
+      "No model training on customer proprietary data"
+    ],
+    "tags": ["copywriting", "brand-voice", "marketing", "blogs", "enterprise"],
+    "similarSlugs": ["copy-ai", "grammarly", "hubspot-breeze"]
+  },
+  {
+    "id": "tool-copy-ai",
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "tagline": "GTM AI platform automating content creation, account research, and sales copy.",
+    "shortDescription": "Workflow-driven writing and go-to-market automation for marketing, sales, and content operations.",
+    "detailedDescription": "Copy.ai evolved from an ad-copy generator into a comprehensive Go-To-Market AI platform. Teams build reusable workflows that scrape prospect news, draft personalized outbound sequences, generate SEO briefs, and maintain consistent messaging across revenue and content functions.",
+    "categoryId": "writing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Starter $49/mo · Enterprise plans",
+    "websiteUrl": "https://www.copy.ai",
+    "domain": "copy.ai",
+    "brandColor": "#45D1B6",
+    "featured": false,
+    "popularity": 80,
+    "addedAt": "2026-02-28",
+    "skillLevel": "All Levels",
+    "features": [
+      "Automated multi-step GTM & content workflows",
+      "Infobase for storing company facts and positioning",
+      "Multi-model routing across top LLMs",
+      "Bulk personalization for outbound email campaigns",
+      "Brand voice profiles and translation"
+    ],
+    "useCases": [
+      "Generating SEO-structured blog drafts and meta descriptions",
+      "Personalizing outbound sales emails from LinkedIn & news signals",
+      "Transforming product changelogs into customer release notes",
+      "Standardizing battlecards and competitive messaging"
+    ],
+    "advantages": [
+      "Combines copywriting with automated GTM workflows",
+      "Model-agnostic architecture picks strong LLMs per task",
+      "Quick templates for beginners alongside deep workflows"
+    ],
+    "tags": ["copywriting", "gtm", "sales-copy", "workflows", "content"],
+    "similarSlugs": ["jasper", "apollo-ai", "grammarly"]
+  },
+  {
+    "id": "tool-descript",
+    "slug": "descript",
+    "name": "Descript",
+    "tagline": "Edit podcasts and videos as effortlessly as editing a text document.",
+    "shortDescription": "Text-based audio & video editor with AI filler-word removal, Studio Sound, Eye Contact, and Underlord.",
+    "detailedDescription": "Descript flips traditional timeline editing on its head by transcribing your footage and letting you cut video simply by deleting words in the script. Its AI suite removes 'ums' in one click, transforms laptop mic recordings into studio-grade audio, fixes eye contact, and cuts viral social clips automatically.",
+    "categoryId": "writing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Hobbyist $19/mo · Creator $35/mo",
+    "websiteUrl": "https://www.descript.com",
+    "domain": "descript.com",
+    "brandColor": "#3B82F6",
+    "featured": false,
+    "popularity": 86,
+    "addedAt": "2026-03-01",
+    "skillLevel": "Beginner",
+    "features": [
+      "Edit video & audio by editing the live text transcript",
+      "Studio Sound AI noise removal and voice enhancement",
+      "Instant filler-word and awkward-silence removal",
+      "AI Eye Contact correction & Overdub voice cloning",
+      "Underlord AI assistant for social clip extraction and captions"
+    ],
+    "useCases": [
+      "Producing weekly YouTube tutorials and podcasts in half the time",
+      "Repurposing hour-long webinars into captioned vertical Reels",
+      "Cleaning up noisy remote interview audio effortlessly",
+      "Fixing single misspoken words via AI voice overdubs"
+    ],
+    "advantages": [
+      "Dramatically lower learning curve than Premiere or Resolve",
+      "Studio Sound rescues almost any poorly recorded mic",
+      "Built-in screen recording and animated captions"
+    ],
+    "tags": ["podcast", "video-editing", "transcript", "audio", "creators"],
+    "similarSlugs": ["runway", "elevenlabs", "heygen"]
+  },
+  {
+    "id": "tool-runway",
+    "slug": "runway",
+    "name": "Runway",
+    "tagline": "Next-generation AI video synthesis, camera control, and visual effects studio.",
+    "shortDescription": "Generate cinematic video from text or images, direct camera motion, and remove backgrounds with Gen-4.",
+    "detailedDescription": "Runway is pioneering AI filmmaking with its Gen-4 video foundation models and web-based VFX suite. Filmmakers, advertisers, and motion designers can generate consistent characters across shots, animate still Midjourney frames, control virtual camera pans, and apply rotoscoping or motion tracking without heavy 3D pipelines.",
+    "categoryId": "video-image",
+    "pricing": "Freemium",
+    "pricingDetails": "Free trial credits · Standard $15/mo · Pro $35/mo",
+    "websiteUrl": "https://runwayml.com",
+    "domain": "runwayml.com",
+    "brandColor": "#8B7CFF",
+    "featured": false,
+    "popularity": 93,
+    "addedAt": "2026-03-02",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Gen-4 Text-to-Video and Image-to-Video generation",
+      "Director Mode for precise camera pan, tilt, and zoom",
+      "Motion Brush to animate specific regions of a scene",
+      "Act-One facial expression transfer for character performances",
+      "Green Screen rotoscoping, inpainting, and super-slow-mo"
+    ],
+    "useCases": [
+      "Creating cinematic B-roll and commercial mood reels",
+      "Animating concept art frames into dynamic pitch trailers",
+      "Isolating subjects from complex backgrounds without a green screen",
+      "Prototyping VFX sequences for independent films"
+    ],
+    "advantages": [
+      "Rich controllable director tools beyond raw prompting",
+      "Consistent world and character coherence in Gen-4",
+      "Complete browser-based creative suite"
+    ],
+    "tags": ["video-generation", "vfx", "filmmaking", "animation", "gen-4"],
+    "similarSlugs": ["midjourney", "heygen", "kling-ai"]
+  },
+  {
+    "id": "tool-elevenlabs",
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "tagline": "Ultra-realistic AI voice generation, speech-to-speech, and multilingual dubbing.",
+    "shortDescription": "Human-grade text-to-speech, custom voice cloning, sound effects, and real-time conversational voice agents.",
+    "detailedDescription": "ElevenLabs sets the benchmark for expressive, lifelike synthetic speech. Creators and developers use it to narrate audiobooks, dub videos into 30+ languages while preserving the speaker's original tone, generate custom Foley sound effects, and build sub-second conversational voice agents via API.",
+    "categoryId": "video-image",
+    "pricing": "Freemium",
+    "pricingDetails": "Free 10k chars/mo · Starter $5/mo · Creator $22/mo",
+    "websiteUrl": "https://elevenlabs.io",
+    "domain": "elevenlabs.io",
+    "brandColor": "#E5E7EB",
+    "featured": false,
+    "popularity": 94,
+    "addedAt": "2026-03-03",
+    "skillLevel": "All Levels",
+    "features": [
+      "Natural multi-emotion Text-to-Speech in 32+ languages",
+      "Instant & Professional Voice Cloning",
+      "Automated video Dubbing Studio preserving speaker identity",
+      "Text-to-Sound-Effects generator for creators",
+      "Low-latency Conversational AI SDK for voice apps"
+    ],
+    "useCases": [
+      "Narrating explainer videos, courses, and audiobooks",
+      "Translating and dubbing YouTube channels for global audiences",
+      "Adding voice acting to indie video games",
+      "Building real-time AI phone and customer support agents"
+    ],
+    "advantages": [
+      "Remarkably natural pacing, breathing, and emotional nuance",
+      "Clean, developer-friendly REST and WebSocket APIs",
+      "Very accessible Starter tier"
+    ],
+    "tags": ["voice", "tts", "dubbing", "audio", "api"],
+    "similarSlugs": ["suno", "heygen", "descript"]
+  },
+  {
+    "id": "tool-suno",
+    "slug": "suno",
+    "name": "Suno",
+    "tagline": "Compose radio-ready songs with vocals, instrumentation, and lyrics from a prompt.",
+    "shortDescription": "AI music creation studio generating full-length tracks across genres from custom lyrics or mood descriptions.",
+    "detailedDescription": "Suno empowers anyone—from hobbyists to video producers—to craft original songs complete with expressive vocals, harmonies, and studio instrumentation. Provide your own lyrics or let Suno write them, pick a genre or BPM vibe, extend sections, and export clean stems for your creative projects.",
+    "categoryId": "video-image",
+    "pricing": "Freemium",
+    "pricingDetails": "Free daily credits · Pro $10/mo · Premier $30/mo",
+    "websiteUrl": "https://suno.com",
+    "domain": "suno.com",
+    "brandColor": "#F59E0B",
+    "featured": false,
+    "popularity": 90,
+    "addedAt": "2026-03-04",
+    "skillLevel": "Beginner",
+    "features": [
+      "Full-song generation with realistic vocals and instruments",
+      "Custom lyric input with structural tags ([Verse], [Chorus])",
+      "Audio upload remixing and song section extensions",
+      "Stem separation for vocals and backing tracks",
+      "Cover mode to reinterpret melodies in new genres"
+    ],
+    "useCases": [
+      "Creating royalty-free custom background tracks for videos",
+      "Demoing songwriting ideas and vocal melodies rapidly",
+      "Making custom jingles for podcasts and indie games",
+      "Fun personalized songs for events and creative experiments"
+    ],
+    "advantages": [
+      "Astonishing vocal clarity and musical cohesion",
+      "Generous daily free credits to experiment",
+      "Simple controls with deep custom lyric flexibility"
+    ],
+    "tags": ["music", "audio", "songs", "vocals", "soundtrack"],
+    "similarSlugs": ["elevenlabs", "runway", "descript"]
+  },
+  {
+    "id": "tool-heygen",
+    "slug": "heygen",
+    "name": "HeyGen",
+    "tagline": "Studio-quality AI video avatars and seamless lip-synced video translation.",
+    "shortDescription": "Turn scripts into presenter-led training videos, product demos, and multilingual localized content.",
+    "detailedDescription": "HeyGen removes cameras, studios, and retakes from corporate and educational video production. Create a digital twin of yourself or pick a realistic stock avatar, paste a script, and produce crisp presenter videos—or translate existing videos into 175+ languages with natural lip-sync.",
+    "categoryId": "video-image",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Creator $29/mo · Team plans",
+    "websiteUrl": "https://www.heygen.com",
+    "domain": "heygen.com",
+    "brandColor": "#648BFF",
+    "featured": false,
+    "popularity": 87,
+    "addedAt": "2026-03-05",
+    "skillLevel": "Beginner",
+    "features": [
+      "Custom digital twin avatars from a short webcam clip",
+      "Lip-synced Video Translate across dozens of languages",
+      "Interactive Avatar API for real-time conversational kiosks",
+      "Slide-to-video presenter layouts and brand kits",
+      "Natural hand gestures and expressive facial motion"
+    ],
+    "useCases": [
+      "Scaling employee onboarding and L&D training modules",
+      "Localizing product launch announcements for international markets",
+      "Sending personalized video outreach at scale",
+      "Creating faceless educational explainer channels"
+    ],
+    "advantages": [
+      "Saves huge production budgets on reshoots when scripts change",
+      "Industry-leading lip-sync quality on translations",
+      "Clean slide-and-script browser editor"
+    ],
+    "tags": ["avatars", "video", "localization", "training", "presenters"],
+    "similarSlugs": ["elevenlabs", "runway", "descript"]
+  },
+  {
+    "id": "tool-kling-ai",
+    "slug": "kling-ai",
+    "name": "Kling AI",
+    "tagline": "High-motion, physically coherent AI video generation up to 2 minutes in length.",
+    "shortDescription": "Text-to-video and image-to-video platform known for realistic physics, fluid motion, and lip-sync.",
+    "detailedDescription": "Kling AI stands out for fluid human movement, realistic physical interactions, and extended clip durations. Creators use its Elements feature to combine characters, objects, and scenes consistently while steering camera trajectories and motion intensity.",
+    "categoryId": "video-image",
+    "pricing": "Freemium",
+    "pricingDetails": "Free daily credits · Standard $10/mo · Pro $37/mo",
+    "websiteUrl": "https://klingai.com",
+    "domain": "klingai.com",
+    "brandColor": "#5EEAD4",
+    "featured": false,
+    "popularity": 86,
+    "addedAt": "2026-03-06",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Realistic 1080p video synthesis with strong physical motion",
+      "Start and End keyframe interpolation for controlled shots",
+      "Multi-element subject consistency across scenes",
+      "Built-in AI lip-sync and audio generation",
+      "Virtual Try-On and motion brush controls"
+    ],
+    "useCases": [
+      "Generating dynamic product showcase clips from static photos",
+      "Visualizing complex action scenes for storyboards",
+      "Creating social media motion graphics and ad hooks",
+      "Animating keyframe transitions seamlessly"
+    ],
+    "advantages": [
+      "Strong physical realism in water, fabric, and human motion",
+      "Keyframe start/end control gives editors precision",
+      "Generous free daily login credits"
+    ],
+    "tags": ["video-generation", "motion", "keyframes", "cinema", "creative"],
+    "similarSlugs": ["runway", "midjourney", "heygen"]
+  },
+  {
+    "id": "tool-elicit",
+    "slug": "elicit",
+    "name": "Elicit",
+    "tagline": "Automate systematic literature reviews across 125M+ peer-reviewed academic papers.",
+    "shortDescription": "AI research assistant that finds relevant studies, extracts structured methodologies, and synthesizes findings.",
+    "detailedDescription": "Built for scientists, graduate students, and policy analysts, Elicit turns weeks of manual systematic review into an auditable structured workflow. Ask a research question and Elicit retrieves peer-reviewed papers, builds a comparison matrix of sample sizes, interventions, and outcomes, and links every extracted cell to its exact PDF quote.",
+    "categoryId": "research",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Plus $12/mo · Pro $49/mo",
+    "websiteUrl": "https://elicit.com",
+    "domain": "elicit.com",
+    "brandColor": "#38BDF8",
+    "featured": false,
+    "popularity": 88,
+    "addedAt": "2026-03-07",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Search across 125M+ academic papers via Semantic Scholar",
+      "Automated extraction matrix (sample size, p-values, methods)",
+      "Direct source-quote verification panel for every extracted cell",
+      "Upload your own PDF library for batch data extraction",
+      "Automated research report synthesis with full bibliography"
+    ],
+    "useCases": [
+      "Conducting systematic literature reviews and meta-analyses",
+      "Comparing experimental methodologies across clinical studies",
+      "Drafting evidence-backed grant proposals and thesis chapters",
+      "Screening hundreds of abstracts in a fraction of the time"
+    ],
+    "advantages": [
+      "Structured table extraction beats generic chat summaries",
+      "Every extracted fact is traceable to verbatim paper quotes",
+      "Exports cleanly to CSV and BibTeX"
+    ],
+    "tags": ["academic", "papers", "literature-review", "science", "citations"],
+    "similarSlugs": ["consensus", "perplexity", "notebooklm"]
+  },
+  {
+    "id": "tool-consensus",
+    "slug": "consensus",
+    "name": "Consensus",
+    "tagline": "Evidence-based academic search engine with an instant Scientific Consensus Meter.",
+    "shortDescription": "Query 200M+ scientific papers to see what peer-reviewed research actually agrees on.",
+    "detailedDescription": "Consensus makes peer-reviewed science immediately searchable and understandable. Ask a yes/no or causal question—from nutrition and neuroscience to machine learning—and Consensus summarizes findings across top journals, displaying a visual Consensus Meter showing the percentage of studies that support or refute the claim.",
+    "categoryId": "research",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Premium $11.99/mo",
+    "websiteUrl": "https://consensus.app",
+    "domain": "consensus.app",
+    "brandColor": "#648BFF",
+    "featured": false,
+    "popularity": 85,
+    "addedAt": "2026-03-08",
+    "skillLevel": "All Levels",
+    "features": [
+      "Consensus Meter aggregating yes/possibly/no across studies",
+      "Study Snapshot badges (RCT, Meta-Analysis, Sample Size)",
+      "Filter by journal quality, citation count, and publication year",
+      "Pro Analysis synthesis grounded strictly in retrieved abstracts",
+      "One-click APA/MLA/BibTeX citation export"
+    ],
+    "useCases": [
+      "Fact-checking health, psychology, and policy claims with science",
+      "Finding high-impact randomized controlled trials quickly",
+      "Supporting journalism and evidence-based essays",
+      "Starting new academic research topics with confidence"
+    ],
+    "advantages": [
+      "Study-type badges highlight methodological rigor at a glance",
+      "Prevents cherry-picking a single outlier paper",
+      "Accessible for both PhDs and curious everyday learners"
+    ],
+    "tags": ["science", "evidence", "journals", "citations", "research"],
+    "similarSlugs": ["elicit", "perplexity", "notebooklm"]
+  },
+  {
+    "id": "tool-julius-ai",
+    "slug": "julius-ai",
+    "name": "Julius AI",
+    "tagline": "Your AI data analyst for spreadsheets, SQL databases, statistical tests, and charts.",
+    "shortDescription": "Upload CSVs, Excel workbooks, or connect Postgres to clean data, run regressions, and export publication charts.",
+    "detailedDescription": "Julius AI brings data science capabilities to anyone comfortable asking questions in plain English. Behind the scenes, it writes and executes real Python, R, or SQL code to clean messy spreadsheets, perform cohort or regression analyses, and generate customizable, exportable visualizations.",
+    "categoryId": "research",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Plus $20/mo · Pro $45/mo",
+    "websiteUrl": "https://julius.ai",
+    "domain": "julius.ai",
+    "brandColor": "#8B7CFF",
+    "featured": false,
+    "popularity": 84,
+    "addedAt": "2026-03-09",
+    "skillLevel": "All Levels",
+    "features": [
+      "Executes verified Python, R, and SQL behind the scenes",
+      "Handles Excel, CSV, Google Sheets, and Postgres connections",
+      "Statistical modeling, forecasting, and ANOVA testing",
+      "Interactive publication-ready chart exports",
+      "Reusable scheduled data workflows and notebooks"
+    ],
+    "useCases": [
+      "Cleaning and merging messy multi-tab Excel exports",
+      "Running statistical validation for academic lab data",
+      "Building cohort retention and revenue churn visualizations",
+      "Creating recurring weekly KPI reports without writing pandas code"
+    ],
+    "advantages": [
+      "Computations run in real Python rather than LLM guesswork",
+      "Transparent code view lets technical users audit every step",
+      "No data science background required"
+    ],
+    "tags": ["data-analysis", "excel", "charts", "python", "statistics"],
+    "similarSlugs": ["chatgpt", "gemini", "elicit"]
+  },
+  {
+    "id": "tool-gamma",
+    "slug": "gamma",
+    "name": "Gamma",
+    "tagline": "Create polished slide decks, memos, and interactive web docs in seconds.",
+    "shortDescription": "AI presentation designer turning rough outlines or documents into modern, responsive decks and microsites.",
+    "detailedDescription": "Gamma eliminates tedious PowerPoint formatting. Paste an outline, article, or prompt, and Gamma structures your narrative into cleanly designed cards with smart layouts, diagrams, embeds, and consistent typography—ready to present live, export to PPTX/PDF, or publish as a shareable web page.",
+    "categoryId": "marketing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free 400 credits · Plus $10/mo · Pro $20/mo",
+    "websiteUrl": "https://gamma.app",
+    "domain": "gamma.app",
+    "brandColor": "#8B7CFF",
+    "featured": false,
+    "popularity": 91,
+    "addedAt": "2026-03-10",
+    "skillLevel": "Beginner",
+    "features": [
+      "Prompt, outline, or document-to-presentation conversion",
+      "Smart fluid card layouts with one-click theme switching",
+      "Built-in AI image generation and diagram blocks",
+      "Export cleanly to PowerPoint, Google Slides, or PDF",
+      "Viewer engagement analytics on shared web decks"
+    ],
+    "useCases": [
+      "Building startup pitch decks and investor updates fast",
+      "Turning dense strategy docs into visual client proposals",
+      "Creating classroom lecture slides from reading notes",
+      "Publishing interactive product one-pagers"
+    ],
+    "advantages": [
+      "Dramatically better visual taste than legacy slide tools",
+      "No pixel-pushing alignment headaches",
+      "Works seamlessly across desktop and mobile screens"
+    ],
+    "tags": ["presentations", "pitch-deck", "slides", "proposals", "design"],
+    "similarSlugs": ["canva", "framer-ai", "notion-ai"]
+  },
+  {
+    "id": "tool-hubspot-breeze",
+    "slug": "hubspot-breeze",
+    "name": "HubSpot Breeze",
+    "tagline": "Unified AI copilot and specialized agents embedded across CRM, marketing, and support.",
+    "shortDescription": "Automate campaign creation, prospect research, blog remixing, and customer support triage inside HubSpot.",
+    "detailedDescription": "HubSpot Breeze brings purpose-built AI directly into your CRM data layer. Instead of copying prospect info into external prompts, Breeze Agents draft personalized outreach grounded in deal history, repurpose case studies into social campaigns, and resolve routine customer tickets using your help center.",
+    "categoryId": "marketing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free CRM tools · Starter from $20/mo · Pro Hubs",
+    "websiteUrl": "https://www.hubspot.com/products/artificial-intelligence",
+    "domain": "hubspot.com",
+    "brandColor": "#FF7A59",
+    "featured": false,
+    "popularity": 85,
+    "addedAt": "2026-03-11",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Breeze Copilot grounded in live CRM contacts and deals",
+      "Content Agent for blogs, landing pages, and case studies",
+      "Social Media Agent analyzing performance & scheduling posts",
+      "Customer Agent resolving support inquiries 24/7",
+      "Automated company enrichment and buyer-intent signals"
+    ],
+    "useCases": [
+      "Preparing account briefings before sales discovery calls",
+      "Repurposing one launch blog across social, email, and landing pages",
+      "Deflecting repetitive Tier-1 support tickets automatically",
+      "Enriching inbound signup leads with firmographic data"
+    ],
+    "advantages": [
+      "Deeply connected to live CRM attribution and customer history",
+      "Unified toolkit across marketing, sales, and service",
+      "Easy adoption for existing HubSpot teams"
+    ],
+    "tags": ["crm", "marketing", "sales", "support", "hubspot"],
+    "similarSlugs": ["apollo-ai", "zapier-central", "jasper"]
+  },
+  {
+    "id": "tool-apollo-ai",
+    "slug": "apollo-ai",
+    "name": "Apollo.io AI",
+    "tagline": "B2B sales intelligence, verified contact enrichment, and AI outbound sequencing.",
+    "shortDescription": "Find ideal decision-makers across 275M+ contacts and automate hyper-relevant outbound email sequences.",
+    "detailedDescription": "Apollo.io combines a massive verified B2B contact database with AI-assisted go-to-market execution. Sales and growth teams use Apollo AI to score accounts, surface buying-intent triggers, draft personalized cold emails based on recent company news, and summarize sales calls automatically.",
+    "categoryId": "marketing",
+    "pricing": "Freemium",
+    "pricingDetails": "Free tier · Basic $49/user/mo · Professional $79/user/mo",
+    "websiteUrl": "https://www.apollo.io",
+    "domain": "apollo.io",
+    "brandColor": "#FACC15",
+    "featured": false,
+    "popularity": 83,
+    "addedAt": "2026-03-12",
+    "skillLevel": "Intermediate",
+    "features": [
+      "AI-assisted lead scoring and natural-language prospect filters",
+      "275M+ verified B2B contacts and company signals",
+      "Hyper-personalized AI email sequence writer",
+      "Automated call recording, transcription, and next-step summaries",
+      "Two-way CRM sync with Salesforce and HubSpot"
+    ],
+    "useCases": [
+      "Building targeted founder or enterprise buyer lists in minutes",
+      "Running tailored outbound campaigns for B2B SaaS launches",
+      "Keeping CRM pipelines updated automatically after calls",
+      "Testing messaging angles across ICP segments"
+    ],
+    "advantages": [
+      "Replaces separate data provider + sequencer subscriptions",
+      "Generous free tier for early-stage founders",
+      "Strong deliverability and email warm-up guidance"
+    ],
+    "tags": ["sales", "b2b", "outbound", "lead-gen", "crm"],
+    "similarSlugs": ["hubspot-breeze", "copy-ai", "zapier-central"]
+  },
+  {
+    "id": "tool-otter-ai",
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "tagline": "Real-time meeting transcription, speaker identification, and automated action items.",
+    "shortDescription": "Live collaborative transcripts, instant summaries, and OtterPilot chat across Zoom, Meet, and Teams.",
+    "detailedDescription": "Otter.ai turns spoken conversations into searchable, shareable knowledge. Whether capturing university lectures, team standups, or media interviews, Otter transcribes in real time, identifies speakers, extracts slide screenshots into notes, and lets you ask Otter AI Chat for action items across past recordings.",
+    "categoryId": "productivity",
+    "pricing": "Freemium",
+    "pricingDetails": "Free 300 mins/mo · Pro $16.99/mo · Business $30/user/mo",
+    "websiteUrl": "https://otter.ai",
+    "domain": "otter.ai",
+    "brandColor": "#3B82F6",
+    "featured": false,
+    "popularity": 84,
+    "addedAt": "2026-03-13",
+    "skillLevel": "Beginner",
+    "features": [
+      "Live streaming transcription with speaker attribution",
+      "Automated slide capture embedded inside meeting notes",
+      "OtterPilot auto-joins calendar calls and posts summaries",
+      "AI Chat across entire historical meeting archive",
+      "Custom vocabulary for industry acronyms and names"
+    ],
+    "useCases": [
+      "Recording college lectures and searching key quotes before exams",
+      "Creating searchable interview transcripts for journalists and UX teams",
+      "Automating standup recaps and follow-up emails",
+      "Keeping asynchronous teammates aligned across time zones"
+    ],
+    "advantages": [
+      "Mature, fast mobile and web transcription",
+      "Live highlighting and commenting during calls",
+      "Generous free monthly minutes"
+    ],
+    "tags": ["transcription", "meetings", "lectures", "voice-notes", "summary"],
+    "similarSlugs": ["granola", "descript", "notion-ai"]
+  },
+  {
+    "id": "tool-surfer-seo",
+    "slug": "surfer-seo",
+    "name": "Surfer",
+    "tagline": "Data-driven SEO content optimization, topical clustering, and AI article drafting.",
+    "shortDescription": "Analyze top-ranking SERPs to structure, write, and score high-converting organic search content.",
+    "detailedDescription": "Surfer combines real-time SERP analysis with AI writing workflows to help marketing teams rank reliably. Its Content Editor scores drafts live against top competitors for heading structure, semantic terms, and depth, while Topical Map spots high-leverage content gaps across your domain.",
+    "categoryId": "marketing",
+    "pricing": "Paid",
+    "pricingDetails": "Essential $99/mo · Scale $219/mo",
+    "websiteUrl": "https://surferseo.com",
+    "domain": "surferseo.com",
+    "brandColor": "#FF6B4A",
+    "featured": false,
+    "popularity": 79,
+    "addedAt": "2026-03-14",
+    "skillLevel": "Intermediate",
+    "features": [
+      "Real-time Content Score against top-ranking competitors",
+      "Topical Map & keyword cluster planning",
+      "Surfer AI full-article generator with internal linking",
+      "Auto-Optimize to refresh decaying older posts",
+      "Native Google Docs and WordPress extensions"
+    ],
+    "useCases": [
+      "Scaling organic SaaS blog acquisition programs",
+      "Auditing and refreshing outdated high-potential articles",
+      "Building structured content briefs for freelance writers",
+      "Identifying competitor keyword gaps"
+    ],
+    "advantages": [
+      "Grounded in live SERP correlation metrics",
+      "Actionable live score makes editing straightforward",
+      "Strong internal linking automation"
+    ],
+    "tags": ["seo", "content-marketing", "keywords", "blogs", "growth"],
+    "similarSlugs": ["jasper", "copy-ai", "hubspot-breeze"]
+  }
+]
